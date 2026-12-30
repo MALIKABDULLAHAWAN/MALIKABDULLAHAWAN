@@ -1,29 +1,40 @@
-# Malik Abdullah Awan
+<div align="center">
 
-AI engineer in Islamabad with a BS in Artificial Intelligence from GIKI (2026). I build LLM agents, RAG systems and the full-stack products around them.
+<img src="assets/header.svg" width="100%" alt="Malik Abdullah Awan, AI engineer: LLM agents, RAG, computer vision and full-stack products" />
 
-[LinkedIn](https://linkedin.com/in/malikabdullahawan-ai) · [Email](mailto:muhammadabdullahasif1074@gmail.com)
+<a href="https://linkedin.com/in/malikabdullahawan-ai"><img src="assets/btn-linkedin.svg" width="150" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:muhammadabdullahasif1074@gmail.com"><img src="assets/btn-email.svg" width="150" alt="Email me" /></a>&nbsp;
+<a href="https://univox-pk.vercel.app"><img src="assets/btn-univox.svg" width="168" alt="UniVox live site" /></a>
 
-## Work
+<img src="assets/about.svg" width="100%" alt="I don&#x27;t just study AI, I ship it. Generative AI, computer vision, deep learning, full-stack and DevOps" />
 
-- **Forward Deployed Engineer, DSIT** (Oct 2026 to present): sole engineer on KarFest, a marketplace with live bidding, built with NestJS, PostgreSQL, Redis, Socket.IO and React.
-- **Web & AI Engineering Intern, Smart Computing** (Jun to Jul 2025): multi-agent LLM workflows and RAG endpoints with FastAPI and React.
+<img src="assets/numbers.svg" width="100%" alt="7 agents, 96% test accuracy, 6,700+ audio files, 417 families supported" />
 
-## Projects
+<img src="assets/h-projects.svg" width="100%" alt="Featured projects" />
 
-- **[Autonomous Research Agent](https://github.com/MALIKABDULLAHAWAN/Autonomous-Research-Agent-System)**: a 7-agent pipeline that searches the web and writes cited research reports. Python, Groq, ChromaDB, LangChain.
-- **[FraudLens](https://github.com/MALIKABDULLAHAWAN/FraudLens-demo)**: scores transactions for fraud, explains each flag with SHAP and sends flagged ones to a human analyst. Demo on synthetic data. XGBoost, LangGraph, FastAPI, React.
-- **[Urdu deepfake audio detection](https://github.com/MALIKABDULLAHAWAN/Urdu-Audio-DeepFake-Detection)**: detects synthetic Urdu speech, with 96% test accuracy from an LSTM and 88% from a CNN. TensorFlow, Librosa.
-- **[Dhyan](https://github.com/MALIKABDULLAHAWAN/FYP)**: a therapy and learning platform for children, with emotion and hand-gesture games. React, Django, face-api.js, MediaPipe.
-- **[CloudPulse](https://github.com/MALIKABDULLAHAWAN/cloudpulse-app)**: a three-service app with a Jenkins pipeline that builds and deploys Docker containers on AWS EC2. Terraform, Ansible and a [Helm chart](https://github.com/MALIKABDULLAHAWAN/cloudpulse-manifests).
-- **[UniVox](https://github.com/MALIKABDULLAHAWAN/Univox.pk)**: verified student reviews and university rankings for Pakistan. Next.js, PostgreSQL. [Live site](https://univox-pk.vercel.app)
+<a href="https://github.com/MALIKABDULLAHAWAN/Autonomous-Research-Agent-System"><img src="assets/p-agent.svg" width="410" alt="Autonomous Research Agent: 7 agents search the web and write cited research reports." /></a>
+<a href="https://github.com/MALIKABDULLAHAWAN/FraudLens-demo"><img src="assets/p-fraud.svg" width="410" alt="FraudLens: Scores transactions for fraud and explains each flag with SHAP. A human decides. Synthetic data." /></a>
+<a href="https://github.com/MALIKABDULLAHAWAN/Urdu-Audio-DeepFake-Detection"><img src="assets/p-urdu.svg" width="410" alt="Urdu Deepfake Detection: Spots synthetic Urdu speech. LSTM 96%, CNN 88% on test data." /></a>
+<a href="https://github.com/MALIKABDULLAHAWAN/FYP"><img src="assets/p-dhyan.svg" width="410" alt="Dhyan: A therapy and learning platform for children, with emotion and hand-gesture games." /></a>
+<a href="https://github.com/MALIKABDULLAHAWAN/cloudpulse-app"><img src="assets/p-cloud.svg" width="410" alt="CloudPulse: A three-service app deployed to AWS EC2 by a Jenkins pipeline." /></a>
+<a href="https://github.com/MALIKABDULLAHAWAN/Univox.pk"><img src="assets/p-univox.svg" width="410" alt="UniVox PK: Verified student reviews and university rankings for Pakistan." /></a>
 
-## Skills
+Also built: [AI attendance system (YOLOv8)](https://github.com/MALIKABDULLAHAWAN/-Yolo-Attendance-System) · [Groq LLM chatbot](https://github.com/MALIKABDULLAHAWAN/Chatbot-using-GroqCloud-API) · [CloudPulse Helm chart](https://github.com/MALIKABDULLAHAWAN/cloudpulse-manifests)
 
-- **AI:** PyTorch, TensorFlow, scikit-learn, OpenCV, YOLOv8, LangChain, RAG, AI agents
-- **Backend and web:** Python, TypeScript, FastAPI, NestJS, Node.js, React, PostgreSQL, Redis
-- **DevOps:** Docker, Kubernetes, Jenkins, Terraform, Ansible, AWS
+<img src="assets/h-journey.svg" width="100%" alt="Journey" />
 
-## Leadership
+<img src="assets/journey.svg" width="100%" alt="Forward Deployed Engineer at DSIT, BS Artificial Intelligence from GIKI, Event Coordinator, Web and AI intern at Smart Computing" />
 
-Event Coordinator at Project TOPI (100+ volunteers, 417 families supported) and the GIKI Mathematical Society (180+ participants).
+<img src="assets/h-stack.svg" width="100%" alt="Tech stack" />
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,pytorch,tensorflow,opencv,sklearn,react,nodejs,nestjs,fastapi,flask,django,nextjs,tailwind,postgres,mysql,redis,docker,kubernetes,jenkins,terraform,ansible,aws,linux,git,github&perline=14" alt="Python, C++, JavaScript, TypeScript, PyTorch, TensorFlow, OpenCV, scikit-learn, React, Node.js, NestJS, FastAPI, Flask, Django, Next.js, Tailwind, PostgreSQL, MySQL, Redis, Docker, Kubernetes, Jenkins, Terraform, Ansible, AWS, Linux, Git, GitHub" />
+
+<img src="assets/h-activity.svg" width="100%" alt="GitHub activity" />
+
+<img width="85%" src="https://github-readme-streak-stats.herokuapp.com/?user=malikabdullahawan&theme=tokyonight&hide_border=true&background=0d1117&stroke=5A4FD4&ring=5A4FD4&fire=ffffff&currStreakLabel=5A4FD4" alt="GitHub contribution streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=malikabdullahawan&bg_color=0D0221&color=9f8eff&line=5A4FD4&point=c4b5fd&area=true&hide_border=true&area_color=2d1f7a" alt="GitHub contribution graph" />
+
+<img src="assets/footer.svg" width="100%" alt="Let&#x27;s build together" />
+
+</div>
